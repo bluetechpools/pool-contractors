@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Tech Pools | Swimming Pool Services in Centennial, CO</title>
+  <meta name="description" content="Blue Tech Pools offers Residential Pool Repair, Commercial Pool Repair, and Radiant LED Lighting in Centennial, CO. Call (303) 718-8291 or email nathanshuffle@yahoo.com." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-light: #ffffff;
+      --bg-soft: #f8fafc;
+      --bg-dark: #090d16;
+      --bg-dark-card: #111827;
+      --border-light: #e2e8f0;
+      --border-dark: rgba(255, 255, 255, 0.12);
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --text-light: #ffffff;
+      --text-light-muted: #94a3b8;
+      --accent-blue: #0284c7;
+      --accent-blue-hover: #0369a1;
+      --accent-blue-glow: #38bdf8;
+      --accent-blue-tint: #e0f2fe;
+      --max-width: 1240px;
+      --header-h: 88px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    /* --- HEADER --- */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: var(--header-h);
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: 0 2px 14px rgba(15, 23, 42, 0.04);
+      z-index: 1000;
+    }
+
+    .header-inner {
+      max-width: var(--max-width);
+      width: 100%;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-dark);
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      height: 58px;
+      width: auto;
+      max-width: 150px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .brand-name {
+      font-size: 0.96rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--accent-blue);
+    }
+
+    .header-phone {
+      background: var(--text-dark);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 6px;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+    }
+
+    .header-phone:hover {
+      background: var(--accent-blue);
+    }
+
+    /* --- SHARED BUTTONS --- */
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent-blue);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 14px 24px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-blue-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--text-dark);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 14px 22px;
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--text-dark);
+      background: var(--bg-soft);
+    }
+
+    /* --- HERO SECTION --- */
+    .hero-section {
+      position: relative;
+      width: 100%;
+      padding-top: calc(var(--header-h) + 56px);
+      padding-bottom: 88px;
+      background-color: var(--bg-soft);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .hero-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+      width: 100%;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-blue);
+      background: var(--accent-blue-tint);
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+
+    .hero-heading {
+      font-size: clamp(2rem, 3.8vw, 3.15rem);
+      font-weight: 800;
+      line-height: 1.13;
+      letter-spacing: -0.02em;
+      color: var(--text-dark);
+      margin-bottom: 18px;
+    }
+
+    .hero-subtext {
+      font-size: 1.03rem;
+      color: var(--text-muted);
+      line-height: 1.72;
+      margin-bottom: 28px;
+    }
+
+    .hero-subtext strong {
+      color: var(--text-dark);
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta-strip strong {
+      color: var(--text-dark);
+    }
+
+    .hero-media-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 16px 38px rgba(15, 23, 42, 0.07);
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 410px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .hero-media-caption {
+      padding: 14px 6px 4px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .hero-status-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-status-dot::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-blue);
+      flex-shrink: 0;
+    }
+
+    .hero-page-link {
+      color: var(--accent-blue);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .hero-page-link:hover {
+      text-decoration: underline;
+    }
+
+    /* --- ABOUT US SECTION --- */
+    .bt-about-section {
+      position: relative;
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .bt-about-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .bt-about-grid {
+      display: grid;
+      grid-template-columns: 0.96fr 1.04fr;
+      gap: 44px;
+      align-items: center;
+      width: 100%;
+    }
+
+    .bt-about-media-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.05);
+    }
+
+    .bt-about-image {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .bt-about-media-bar {
+      padding: 14px 6px 4px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .bt-about-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bt-about-badge::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-blue);
+      flex-shrink: 0;
+    }
+
+    .bt-about-inline-link {
+      color: var(--accent-blue);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .bt-about-inline-link:hover {
+      text-decoration: underline;
+    }
+
+    .bt-about-eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-blue);
+      background: var(--accent-blue-tint);
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+
+    .bt-about-heading {
+      font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+    }
+
+    .bt-about-lead {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      line-height: 1.72;
+      margin-bottom: 14px;
+    }
+
+    .bt-about-lead strong {
+      color: var(--text-dark);
+    }
+
+    .bt-about-text {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      line-height: 1.72;
+      margin-bottom: 22px;
+    }
+
+    .bt-about-highlights {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .bt-about-highlights li {
+      position: relative;
+      padding-left: 20px;
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .bt-about-highlights li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-blue);
+    }
+
+    .bt-about-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* --- SERVICES SECTION --- */
+    .bt-services-section {
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-soft);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .bt-services-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .bt-section-header {
+      max-width: 720px;
+      margin-bottom: 44px;
+    }
+
+    .bt-section-eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-blue);
+      background: var(--accent-blue-tint);
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    .bt-section-heading {
+      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+
+    .bt-section-subtext {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.68;
+    }
+
+    .bt-services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      width: 100%;
+    }
+
+    .bt-service-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .bt-service-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-blue);
+      box-shadow: 0 14px 30px rgba(2, 132, 199, 0.08);
+    }
+
+    .bt-service-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: var(--accent-blue-tint);
+      color: var(--accent-blue);
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .bt-service-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .bt-service-desc {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.68;
+    }
+
+    .bt-services-cta {
+      margin-top: 32px;
+    }
+
+    /* --- WHY CHOOSE US SECTION --- */
+    .bt-why-section {
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .bt-why-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .bt-why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      width: 100%;
+    }
+
+    .bt-why-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 26px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .bt-why-card:hover {
+      border-color: var(--accent-blue);
+      transform: translateY(-2px);
+    }
+
+    .bt-why-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-blue);
+      margin-bottom: 10px;
+    }
+
+    .bt-why-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .bt-why-desc {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* --- CLIENT REVIEWS SECTION --- */
+    .bt-reviews-section {
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-soft);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .bt-reviews-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .bt-reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      width: 100%;
+    }
+
+    .bt-review-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
+    }
+
+    .bt-review-stars {
+      color: var(--accent-blue);
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .bt-review-quote {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .bt-review-author {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .bt-review-name {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+
+    .bt-review-meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* --- CONTACT SECTION --- */
+    .bt-contact-section {
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .bt-contact-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .bt-contact-info-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 32px;
+    }
+
+    .bt-contact-info-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+
+    .bt-contact-info-sub {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      line-height: 1.65;
+    }
+
+    .bt-contact-items {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .bt-contact-items li {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .bt-contact-items li strong {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-blue);
+      margin-bottom: 4px;
+    }
+
+    .bt-contact-items a,
+    .bt-contact-items span {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      text-decoration: none;
+    }
+
+    .bt-contact-items a:hover {
+      color: var(--accent-blue);
+    }
+
+    /* --- FOOTER --- */
+    .bt-footer {
+      width: 100%;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding-top: 72px;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .bt-footer-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .bt-footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.85fr 1fr 1.15fr;
+      gap: 32px;
+      padding-bottom: 52px;
+      border-bottom: 1px solid var(--border-dark);
+      align-items: start;
+    }
+
+    .bt-footer-brand-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .bt-footer-logo {
+      height: 52px;
+      width: auto;
+      max-width: 140px;
+      object-fit: contain;
+      display: block;
+      background: #ffffff;
+      padding: 4px;
+      border-radius: 8px;
+    }
+
+    .bt-footer-brand {
+      font-size: 1.05rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+    }
+
+    .bt-footer-about {
+      font-size: 0.92rem;
+      color: var(--text-light-muted);
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .bt-footer-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-blue-glow);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 6px 10px;
+      border-radius: 4px;
+    }
+
+    .bt-footer-heading {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #ffffff;
+      margin-bottom: 16px;
+    }
+
+    .bt-footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bt-footer-links a {
+      color: var(--text-light-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s ease;
+    }
+
+    .bt-footer-links a:hover {
+      color: var(--accent-blue-glow);
+    }
+
+    .bt-footer-contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: var(--text-light-muted);
+    }
+
+    .bt-footer-contact-list strong {
+      color: #ffffff;
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 2px;
+    }
+
+    .bt-footer-contact-list a {
+      color: var(--text-light-muted);
+      text-decoration: none;
+    }
+
+    .bt-footer-contact-list a:hover {
+      color: var(--accent-blue-glow);
+    }
+
+    .bt-footer-map-box {
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-dark-card);
+    }
+
+    .bt-footer-map-box iframe {
+      width: 100%;
+      height: 220px;
+      display: block;
+      border: 0;
+    }
+
+    .bt-footer-bottom {
+      padding: 22px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-light-muted);
+    }
+
+    .bt-footer-credit a {
+      color: var(--accent-blue-glow);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .bt-footer-credit a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 1080px) {
+      .bt-footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .header-phone { display: none; }
+      .hero-grid,
+      .bt-about-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .bt-services-grid,
+      .bt-why-grid,
+      .bt-reviews-grid,
+      .bt-contact-items {
+        grid-template-columns: 1fr;
+      }
+      .hero-image,
+      .bt-about-image {
+        height: 310px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-menu { gap: 14px; }
+      .nav-link { font-size: 0.78rem; }
+      .brand-name { display: none; }
+      .hero-section {
+        padding-top: calc(var(--header-h) + 36px);
+        padding-bottom: 64px;
+      }
+      .bt-about-section,
+      .bt-services-section,
+      .bt-why-section,
+      .bt-reviews-section,
+      .bt-contact-section {
+        padding: 64px 0;
+      }
+      .hero-container,
+      .bt-about-container,
+      .bt-services-container,
+      .bt-why-container,
+      .bt-reviews-container,
+      .bt-contact-container,
+      .bt-footer-container {
+        padding: 0 16px;
+      }
+      .bt-footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-image,
+      .bt-about-image {
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <img
+          src="/Users/mc/Downloads/logo.png"
+          onerror="this.onerror=null; this.src='https://bluetechpool.wordpress.com/wp-content/uploads/2026/12/logo.png?w=302&h=302&allow_lossy=1';"
+          alt="Blue Tech Pools Logo"
+          class="brand-logo"
+        />
+        <span class="brand-name">Blue Tech Pools</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:3037188291" class="header-phone">(303) 718-8291</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-grid">
+
+        <div>
+          <span class="hero-eyebrow">Blue Tech Pools &bull; Centennial, CO</span>
+          <h1 class="hero-heading">Crystal-Clear Pool Care &amp; Reliable Solutions in Centennial, CO.</h1>
+          <p class="hero-subtext">
+            <strong>Blue Tech Pools</strong> serves homeowners and commercial properties in <strong>Centennial, CO</strong> with dependable pool repair, equipment care, and radiant lighting upgrades built for clean, swim-ready water.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="tel:3037188291" class="btn-primary">Call (303) 718-8291</a>
+            <a href="services.html" class="btn-secondary">Services</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <span><strong>Location:</strong> Centennial, CO</span>
+            <span><strong>Email:</strong> nathanshuffle@yahoo.com</span>
+          </div>
+        </div>
+
+        <div class="hero-media-card">
+          <img
+            src="https://static.contractors-corp.com/media/_versions_jpg/article/shutterstock_1476009647_iRvp__v1200x1200__.jpg"
+            alt="Blue Tech Pools Swimming Pool Service in Centennial, CO"
+            class="hero-image"
+          />
+          <div class="hero-media-caption">
+            <span class="hero-status-dot">Serving Centennial, CO</span>
+            <a href="contact.html" class="hero-page-link">Request a Quote &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about-section" class="bt-about-section">
+    <div class="bt-about-container">
+      <div class="bt-about-grid">
+
+        <div class="bt-about-media-card">
+          <img
+            src="https://vanbas.pro/images/3-bi-6670b.jpg"
+            alt="Blue Tech Pools Team and Swimming Pool Craftsmanship in Centennial, CO"
+            class="bt-about-image"
+          />
+          <div class="bt-about-media-bar">
+            <span class="bt-about-badge">Blue Tech Pools &bull; Centennial, CO</span>
+            <a href="contact.html" class="bt-about-inline-link">Get in Touch &rarr;</a>
+          </div>
+        </div>
+
+        <div>
+          <span class="bt-about-eyebrow">About Us</span>
+          <h2 class="bt-about-heading">Dedicated Pool Professionals Serving Centennial, CO.</h2>
+          <p class="bt-about-lead">
+            <strong>Blue Tech Pools</strong> was built around a straightforward promise: keep pools across <strong>Centennial, CO</strong> clean, safe, and running reliably with honest communication and careful workmanship.
+          </p>
+          <p class="bt-about-text">
+            From backyard residential pools to high-traffic commercial facilities, we focus on practical diagnostics, lasting repairs, and clean lighting installations so property owners can enjoy trouble-free operation season after season.
+          </p>
+
+          <ul class="bt-about-highlights">
+            <li>Dependable pool repair and lighting solutions in Centennial, CO</li>
+            <li>Clear communication and practical options before work starts</li>
+            <li>Direct support by phone at (303) 718-8291 or email at nathanshuffle@yahoo.com</li>
+          </ul>
+
+          <div class="bt-about-cta-group">
+            <a href="about.html" class="btn-primary">More About Us</a>
+            <a href="tel:3037188291" class="btn-secondary">Call (303) 718-8291</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services-section" class="bt-services-section">
+    <div class="bt-services-container">
+      <div class="bt-section-header">
+        <span class="bt-section-eyebrow">Our Services</span>
+        <h2 class="bt-section-heading">Pool Repair &amp; Lighting Services in Centennial, CO.</h2>
+        <p class="bt-section-subtext">
+          Blue Tech Pools delivers focused residential repair, commercial pool service, and radiant LED lighting in Centennial, CO.
+        </p>
+      </div>
+
+      <div class="bt-services-grid">
+
+        <article class="bt-service-card">
+          <div>
+            <span class="bt-service-num">01</span>
+            <h3 class="bt-service-title">Residential Pool Repair</h3>
+            <p class="bt-service-desc">
+              Prompt troubleshooting and repair for backyard pools in Centennial, CO—addressing circulation issues, pumps, filters, valves, leaks, and surface or tile wear so home pools stay ready to swim.
+            </p>
+          </div>
+        </article>
+
+        <article class="bt-service-card">
+          <div>
+            <span class="bt-service-num">02</span>
+            <h3 class="bt-service-title">Commercial Pool Repair</h3>
+            <p class="bt-service-desc">
+              Responsive, reliable repair support for commercial pools in Centennial, CO—keeping multi-use water systems, pumps, and essential equipment operating smoothly with minimal downtime.
+            </p>
+          </div>
+        </article>
+
+        <article class="bt-service-card">
+          <div>
+            <span class="bt-service-num">03</span>
+            <h3 class="bt-service-title">Radiant LED Lighting</h3>
+            <p class="bt-service-desc">
+              Energy-efficient, vibrant pool and deck illumination in Centennial, CO that enhances evening visibility, safety, and atmosphere around your swimming pool.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="bt-services-cta">
+        <a href="services.html" class="btn-primary">Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US SECTION -->
+  <section id="why-choose-us" class="bt-why-section">
+    <div class="bt-why-container">
+      <div class="bt-section-header">
+        <span class="bt-section-eyebrow">Why Choose Us</span>
+        <h2 class="bt-section-heading">Why Centennial, CO Pool Owners Trust Blue Tech Pools.</h2>
+        <p class="bt-section-subtext">
+          Practical workmanship, clear answers, and dependable follow-through on every residential and commercial pool project.
+        </p>
+      </div>
+
+      <div class="bt-why-grid">
+
+        <article class="bt-why-card">
+          <span class="bt-why-tag">Targeted Diagnostics</span>
+          <h3 class="bt-why-title">Fix the Root Cause First</h3>
+          <p class="bt-why-desc">
+            We pinpoint real equipment, circulation, or lighting problems in Centennial, CO rather than applying temporary patches that fail again.
+          </p>
+        </article>
+
+        <article class="bt-why-card">
+          <span class="bt-why-tag">Residential &amp; Commercial</span>
+          <h3 class="bt-why-title">Built for Every Pool Setup</h3>
+          <p class="bt-why-desc">
+            Whether servicing a private backyard pool or a busy commercial facility in Centennial, CO, we adapt our work to your exact system needs.
+          </p>
+        </article>
+
+        <article class="bt-why-card">
+          <span class="bt-why-tag">Direct Communication</span>
+          <h3 class="bt-why-title">Straightforward Service &amp; Quotes</h3>
+          <p class="bt-why-desc">
+            Reach out directly at (303) 718-8291 or nathanshuffle@yahoo.com for honest recommendations, clean installations, and dependable scheduling.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT REVIEWS SECTION -->
+  <section id="reviews-section" class="bt-reviews-section">
+    <div class="bt-reviews-container">
+      <div class="bt-section-header">
+        <span class="bt-section-eyebrow">Client Reviews</span>
+        <h2 class="bt-section-heading">What Customers Say in Centennial, CO.</h2>
+        <p class="bt-section-subtext">
+          Feedback from homeowners and property managers who rely on Blue Tech Pools for repairs and lighting upgrades.
+        </p>
+      </div>
+
+      <div class="bt-reviews-grid">
+
+        <article class="bt-review-card">
+          <div>
+            <div class="bt-review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="bt-review-quote">
+              &ldquo;Blue Tech Pools tracked down our pool equipment issue quickly and got everything running smoothly again. Clear communication and very reliable work.&rdquo;
+            </p>
+          </div>
+          <div class="bt-review-author">
+            <div class="bt-review-name">David H.</div>
+            <div class="bt-review-meta">Residential Pool Repair &bull; Centennial, CO</div>
+          </div>
+        </article>
+
+        <article class="bt-review-card">
+          <div>
+            <div class="bt-review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="bt-review-quote">
+              &ldquo;Having a dependable team for our commercial pool repairs in Centennial, CO makes a big difference. Fast response times and thorough repairs every visit.&rdquo;
+            </p>
+          </div>
+          <div class="bt-review-author">
+            <div class="bt-review-name">Rachel M.</div>
+            <div class="bt-review-meta">Commercial Pool Repair &bull; Centennial, CO</div>
+          </div>
+        </article>
+
+        <article class="bt-review-card">
+          <div>
+            <div class="bt-review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="bt-review-quote">
+              &ldquo;The radiant LED lighting upgrade completely transformed our pool at night. Clean installation, bright color options, and great service from start to finish.&rdquo;
+            </p>
+          </div>
+          <div class="bt-review-author">
+            <div class="bt-review-name">Kevin T.</div>
+            <div class="bt-review-meta">Radiant LED Lighting &bull; Centennial, CO</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact-section" class="bt-contact-section">
+    <div class="bt-contact-container">
+      <div class="bt-section-header">
+        <span class="bt-section-eyebrow">Contact Us</span>
+        <h2 class="bt-section-heading">Get in Touch in Centennial, CO.</h2>
+        <p class="bt-section-subtext">
+          Call or email Blue Tech Pools for Residential Pool Repair, Commercial Pool Repair, or Radiant LED Lighting in Centennial, CO.
+        </p>
+      </div>
+
+      <div class="bt-contact-info-card">
+        <h3 class="bt-contact-info-title">Blue Tech Pools</h3>
+        <p class="bt-contact-info-sub">
+          Serving residential and commercial pool owners throughout Centennial, CO.
+        </p>
+
+        <ul class="bt-contact-items">
+          <li>
+            <strong>Phone</strong>
+            <a href="tel:3037188291">(303) 718-8291</a>
+          </li>
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:nathanshuffle@yahoo.com">nathanshuffle@yahoo.com</a>
+          </li>
+          <li>
+            <strong>Service Area</strong>
+            <span>Centennial, CO</span>
+          </li>
+        </ul>
+
+        <a href="tel:3037188291" class="btn-primary">Call (303) 718-8291</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bt-footer">
+    <div class="bt-footer-container">
+      <div class="bt-footer-grid">
+
+        <div>
+          <div class="bt-footer-brand-row">
+            <img
+              src="/Users/mc/Downloads/logo.png"
+              onerror="this.onerror=null; this.src='https://bluetechpool.wordpress.com/wp-content/uploads/2026/12/logo.png?w=302&h=302&allow_lossy=1';"
+              alt="Blue Tech Pools Logo"
+              class="bt-footer-logo"
+            />
+            <div class="bt-footer-brand">Blue Tech Pools</div>
+          </div>
+          <p class="bt-footer-about">
+            Residential pool repair, commercial pool repair, and radiant LED lighting serving Centennial, CO.
+          </p>
+          <span class="bt-footer-badge">Centennial, CO</span>
+        </div>
+
+        <div>
+          <h3 class="bt-footer-heading">Quick Links</h3>
+          <ul class="bt-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="bt-footer-heading">Contact Info</h3>
+          <ul class="bt-footer-contact-list">
+            <li>
+              <strong>Phone</strong>
+              <a href="tel:3037188291">(303) 718-8291</a>
+            </li>
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:nathanshuffle@yahoo.com">nathanshuffle@yahoo.com</a>
+            </li>
+            <li>
+              <strong>Service Area</strong>
+              <span>Centennial, CO</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="bt-footer-heading">Centennial, CO Map</h3>
+          <div class="bt-footer-map-box">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d543098.7352974212!2d-104.88592795!3d39.666671949999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2a5a639d18266dcf%3A0xd2845cde51a401e8!2sBlue%20Tech%20Pools!5e1!3m2!1sen!2s!4v1796420061565!5m2!1sen!2s"
+              width="400"
+              height="300"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="Blue Tech Pools Location Map in Centennial, CO"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="bt-footer-bottom">
+        <span>&copy; 2026 Blue Tech Pools. All rights reserved.</span>
+        <span class="bt-footer-credit">Website by <a href="https://therankinggeeks.ai/" target="_blank" rel="noopener noreferrer">The Ranking Geeks</a></span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
